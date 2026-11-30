@@ -8,7 +8,7 @@
 
 Приложения без активного правила продолжат использовать обычное подключение.
 
-**[Скачать Proxy Utility 0.2.15 Beta ↓][download]**
+**[Скачать Proxy Utility 0.2.16 Beta ↓][download]**
 
 Windows 10 и 11 · x64 · EXE-установщик · 29,9 МБ
 
@@ -59,7 +59,7 @@ Windows 10 и 11 · x64 · EXE-установщик · 29,9 МБ
 
 [Сообщите о проблеме или предложите улучшение][issues]. Для ошибки подключения укажите версию Windows, версию Proxy Utility, приложение, протокол прокси и шаги для воспроизведения. Пароли, токены и данные частных прокси в обращение добавлять не нужно.
 
-[download]: https://github.com/thenoobie14/proxy-utility-download/releases/download/v0.2.15.0/ProxyUtility-Beta-Setup-0.2.15.0.exe
-[release]: https://github.com/thenoobie14/proxy-utility-download/releases/tag/v0.2.15.0
+[download]: https://github.com/thenoobie14/proxy-utility-download/releases/download/v0.2.16.0/ProxyUtility-Beta-Setup-0.2.16.0.exe
+[release]: https://github.com/thenoobie14/proxy-utility-download/releases/tag/v0.2.16.0
 [site]: https://proxyutiliy.ru/
 [issues]: https://github.com/thenoobie14/proxy-utility-download/issues/new
